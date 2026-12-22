@@ -17,7 +17,7 @@ source:
     - 0006-Fix-swig-4.3-multi-phase-module-init.patch
 
 build:
-  number: 1
+  number: 2
   skip:
     - win
     - osx
